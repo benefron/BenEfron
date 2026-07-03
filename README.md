@@ -27,4 +27,4 @@ Python, PyTorch, scikit-learn, NumPy/SciPy; LLM and agentic systems, RAG, Notebo
 ### Elsewhere
 
 - Portfolio: [benefron.github.io](https://benefron.github.io)
-- LinkedIn: [ben-efron](https://linkedin.com/in/ben-efron-b19256b2)
+- LinkedIn: [ben-efron](https://www.linkedin.com/in/ben-efron-phd-b19256b2/)
