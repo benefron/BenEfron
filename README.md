@@ -1,30 +1,53 @@
 # Ben Efron, PhD
 
-Computational neuroscientist and end-to-end builder, working at the interface of experimental neuroscience and machine learning. I design and run the experiments, then build the software, pipelines, and models that turn the data into insight. My focus now is bringing biological domain knowledge together with ML and LLM/agentic engineering, so the tools I build are genuinely useful to other scientists.
+Neuroscientist and systems engineer. My passion is translating biological concepts into
+algorithms and technology: how sensory systems encode information, adapt, and learn, carried
+into systems that run on real hardware. I build those systems end to end, from the rigs and
+microcontroller code to the real-time software, the models, and the analysis.
+
+I am a postdoc at the University of Liège, where I work with imec's engineers on closed-loop
+experiments on high-density microelectrode arrays (HD-MEA).
 
 ### What I work on
 
-- **Mechanistic and Bayesian modeling** of neural systems: information-theoretic (infomax) encoding paired with state-space decoders, implemented in PyTorch.
-- **LLM and agentic tools** for scientific work: retrieval and scoring pipelines, knowledge-base-grounded assistants, and editing agents.
-- **Experimental and hardware systems**: closed-loop electrophysiology on high-density microelectrode arrays, with real-time acquisition, control, and analysis.
+- **Sensing and closed-loop systems.** Real-time acquisition, multi-device synchronisation and
+  closed-loop control; sensor and actuator rigs on Arduino and Teensy with custom PCBs.
+- **Bio-inspired encoding and estimation.** Spiking encoders for touch-sensor arrays, and an
+  event-gated Kalman decoder whose compute follows sensor activity rather than array size.
+- **Simulation and analysis.** Simulators that generate labelled sensory data to train and test
+  models; statistical and machine-learning analysis of neural and behavioural data.
+- **Working with AI agents.** Tooling and practice for building research software with coding
+  agents under clear rules.
 
 ### Selected projects
 
-- **[sensoryforge](https://github.com/benefron/sensoryforge)**: modular PyTorch framework for simulating sensory encoding, from stimulus generation through sensory-space responses to spiking neuron populations; can also simulate HD-MEA recordings and responses to stimulation.
-- **[job-search-agent](https://github.com/benefron/job-search-agent)**: agentic discovery pipeline that scrapes postings, scores matches against a profile with an LLM, and refines from human feedback; scheduled with GitHub Actions and surfaced through a dashboard.
-- **[scientific-publications](https://github.com/benefron/scientific-publications)**: agentic workspace for scientific writing and editing (manuscripts, reports, talks), with NotebookLM-grounded editing, language, and proofreading agents.
+- **[sensoryforge](https://github.com/benefron/sensoryforge)**: GPU-accelerated PyTorch simulator
+  of sensory encoding; generates labelled data sets to train and test models.
+- **[Detection_task](https://github.com/benefron/Detection_task)**: closed-loop behavioural system
+  for training and testing mice on an object-detection task; the rig behind the *Current Biology* paper.
+- **[Arduino_Codes](https://github.com/benefron/Arduino_Codes)**: microcontroller control of
+  stepper motors, servos and linear actuators for stimulus presentation.
+- **[Electrode-view](https://github.com/benefron/Electrode-view)**: PyQt5 tool that maps electrodes
+  across Open Ephys channels, HD-MEA pixel addresses and physical coordinates.
+- **[learning_protocol](https://github.com/benefron/learning_protocol)**: closed-loop learning
+  protocol for neuronal cultures on an HD-MEA, after Shahaf and Marom (2001).
+- **[living-ledger](https://github.com/benefron/living-ledger)**: project memory for AI coding
+  agents that lives in git; every session starts from what is already decided.
 
 ### Background
 
-- **Postdoctoral Researcher**, University of Liège (NEMODEI project, with imec): building in-vitro electrophysiology on HD-MEAs; I bridge the experimental biology and the computational methods.
-- **PhD, Systems & Computational Neuroscience**, Weizmann Institute of Science; first-author paper in *Current Biology* (2025) on whisker-generated sounds in mice.
-- **BSc Psychobiology** (Magna Cum Laude), Hebrew University of Jerusalem; bioinformatics background.
+- Postdoctoral researcher, University of Liège (NEMODEI, with imec and VUB Brubotics), 2024 to now.
+- PhD in Systems Neuroscience, Weizmann Institute of Science; first-author paper in
+  *[Current Biology](https://doi.org/10.1016/j.cub.2025.01.061)* (2025) on whisker-generated sounds.
+- BSc Psychobiology (magna cum laude), Hebrew University of Jerusalem.
+- Before research: sound and light engineer for live productions, 2010 to 2017.
 
 ### Toolbox
 
-Python, PyTorch, scikit-learn, NumPy/SciPy; LLM and agentic systems, RAG, NotebookLM; Linux, HPC/GPU, Git, Docker; PyQt5, SpikeInterface, DeepLabCut.
+Python, PyTorch, NumPy/SciPy, pandas, scikit-learn, MATLAB · Arduino, Teensy, C++, custom PCBs,
+NI DAQ, Bonsai RX · PyQt5 · Open Ephys, SpikeInterface, Kilosort, DeepLabCut · Linux, HPC, Git,
+GitHub Actions · Claude Code, MCP, RAG
 
 ### Elsewhere
 
-- Portfolio: [benefron.github.io](https://benefron.github.io)
-- LinkedIn: [ben-efron](https://www.linkedin.com/in/ben-efron-phd-b19256b2/)
+[Portfolio](https://benefron.github.io) · [LinkedIn](https://www.linkedin.com/in/ben-efron-phd-b19256b2/)
