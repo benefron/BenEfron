@@ -21,8 +21,8 @@ experiments on high-density microelectrode arrays (HD-MEA).
 
 ### Selected projects
 
-- **[sensoryforge](https://github.com/benefron/sensoryforge)**: GPU-accelerated PyTorch simulator
-  of sensory encoding; generates labelled data sets to train and test models.
+- **SensoryForge** (source private): PyTorch simulator of sensory encoding; generates labelled
+  data sets to train and test models.
 - **[Detection_task](https://github.com/benefron/Detection_task)**: closed-loop behavioural system
   for training and testing mice on an object-detection task; the rig behind the *Current Biology* paper.
 - **[Arduino_Codes](https://github.com/benefron/Arduino_Codes)**: microcontroller control of
